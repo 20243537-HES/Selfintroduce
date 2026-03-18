@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+    line-height: 1.6;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: black;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    margin-left: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+    background: rgba(255, 122, 0, 0.25);
+    color: #ffb347;
+    transform: translateY(-2px);
+}
+
+nav a:focus {
+    outline: 2px dashed rgba(255, 122, 0, 0.8);
+    outline-offset: 4px;
+}
+
+/* HERO */
+.hero {
+    height: 60vh;
+    background: url("images/work1.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.overlay h2 {
+    color: #ffb347;
+    font-size: 3.2rem;
+    letter-spacing: 0.06em;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+}
+
+.overlay p {
+    font-size: 1.25rem;
+    letter-spacing: 0.1em;
+    opacity: 0.88;
+    margin-top: 12px;
+}
+
+/* SPLIT LAYOUT */
+.split {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 10%;
+}
+
+/* reverse layout */
+.reverse {
+    flex-direction: row-reverse;
+}
+
+/* IMAGE SIZE CONTROL ✅ */
+.split img {
+    width: 40%;
+    max-width: 400px;
+    border-radius: 12px;
+}
+
+/* TEXT AREA ✅ */
+.split div {
+    width: 50%;
+}
+
+h2 {
+    color: #ff7a00;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
